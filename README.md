@@ -1,3 +1,6 @@
+i lost access to my previous pt account,
+add me in ponytown if you were in my
+Friendslist if you want
 <img src="https://files.catbox.moe/5dbdkh.png" align=left width="350" align="left"> 
 
 
